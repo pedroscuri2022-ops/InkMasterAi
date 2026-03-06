@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InkMaster AI | Tu Equipo Editorial de Élite con IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --accent: #3b82f6;
+            --bg: #fdfdfd;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--primary);
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .card-gradient:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .step-number {
+            font-size: 4rem;
+            opacity: 0.1;
+            position: absolute;
+            top: -1rem;
+            left: 0;
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between px-8 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-bold serif italic">InkMaster AI</div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium">
+            <a href="#asistentes" class="hover:text-blue-600">Asistentes</a>
+            <a href="#como-funciona" class="hover:text-blue-600">Cómo funciona</a>
+            <a href="#precios" class="hover:text-blue-600">Precios</a>
+        </div>
+        <a href="#precios" class="bg-black text-white px-6 py-2 rounded-full text-sm hover:bg-gray-800 transition">Probar ahora</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-4xl mx-auto text-center py-20 px-6">
+        <h1 class="text-5xl md:text-7xl serif mb-6 leading-tight">
+            Tu historia merece ser <span class="italic text-blue-600">inolvidable.</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+            No somos un generador de texto genérico. Somos una suite de 15 Gems especializados diseñados para diseccionar tu trama, profundizar personajes y perfeccionar cada línea de diálogo.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="#asistentes" class="bg-black text-white px-8 py-4 rounded-xl font-semibold hover:scale-105 transition">Explorar Asistentes</a>
+            <a href="#" class="border border-gray-300 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition">Ver Demo en Canvas</a>
+        </div>
+    </section>
+
+    <!-- Cómo Funciona -->
+    <section id="como-funciona" class="bg-gray-50 py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl serif text-center mb-16 underline decoration-blue-500 underline-offset-8">El Proceso Creativo</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="relative">
+                    <span class="step-number">01</span>
+                    <h3 class="text-xl font-bold mb-4">Pega tu texto</h3>
+                    <p class="text-gray-600">Sube tu escena, capítulo o escaleta directamente en nuestra interfaz optimizada para Canvas.</p>
+                </div>
+                <div class="relative">
+                    <span class="step-number">02</span>
+                    <h3 class="text-xl font-bold mb-4">IA Especializada</h3>
+                    <p class="text-gray-600">Tu asistente (Gem) analiza la estructura, psicología y ritmo según reglas literarias reales.</p>
+                </div>
+                <div class="relative">
+                    <span class="step-number">03</span>
+                    <h3 class="text-xl font-bold mb-4">Pulido Maestro</h3>
+                    <p class="text-gray-600">Recibe sugerencias profundas para transformar tu borrador en una obra lista para publicar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Asistentes -->
+    <section id="asistentes" class="py-20 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl serif mb-4">Nuestra Suite de Especialistas</h2>
+            <p class="text-gray-500 italic">Haz clic en el asistente que tu historia necesita hoy.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Asistente 1 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Polígrafo de Subtexto</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Diálogos explicativos y planos.</p>
+                <p class="text-gray-600 mb-6 text-sm">Identifica lo que tus personajes ocultan y transforma charlas aburridas en máscaras de tensión.</p>
+                <button onclick="alert('Conectando con Gem: Polígrafo de Subtexto...')" class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 2 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Cartógrafo de Tensión</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Escenas de relleno o aburridas.</p>
+                <p class="text-gray-600 mb-6 text-sm">Mapea el pulso de tu escena y detecta dónde el lector podría soltar el libro.</p>
+                <button onclick="alert('Iniciando Mapa de Calor Narrativo...')" class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 3 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Guardián de la Voz</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Personajes que suenan igual.</p>
+                <p class="text-gray-600 mb-6 text-sm">Crea perfiles lingüísticos únicos para que cada protagonista tenga su propio ADN verbal.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 4 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Arquitecto de Foreshadowing</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Giros finales poco creíbles.</p>
+                <p class="text-gray-600 mb-6 text-sm">Siembra pistas maestras en tus primeros capítulos para un clímax impactante.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 5 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Auditor de Coherencia</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Agujeros de guion en Magia/Sci-Fi.</p>
+                <p class="text-gray-600 mb-6 text-sm">Mantiene tus reglas del mundo intactas y evita contradicciones lógicas.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 6 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Analista de Ritmo (BPM)</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Prosa pesada o demasiado rápida.</p>
+                <p class="text-gray-600 mb-6 text-sm">Analiza la longitud de tus frases y sugiere cortes para mantener el pulso.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 7 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Escultor Sensorial</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Descripciones planas o visuales.</p>
+                <p class="text-gray-600 mb-6 text-sm">Añade capas de olor, tacto y sonido para una inmersión total en la escena.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 8 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Abogado del Diablo</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Villanos planos o caricaturescos.</p>
+                <p class="text-gray-600 mb-6 text-sm">Justifica las acciones del antagonista para hacerlo humano y aterrador.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 9 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Detector de Ecos</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Repeticiones y muletillas de autor.</p>
+                <p class="text-gray-600 mb-6 text-sm">Limpia la "estática" de tu prosa eliminando palabras repetidas inconscientemente.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 10 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Beta Reader AI</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Falta de feedback honesto.</p>
+                <p class="text-gray-600 mb-6 text-sm">Simula la reacción de 3 perfiles de lector: El Crítico, El Emocional y El Superficial.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 11 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Dramaturgo Socrático</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Charlas vacías sin conflicto.</p>
+                <p class="text-gray-600 mb-6 text-sm">Transforma diálogos de relleno en duelos dialécticos de alta tensión.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 12 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Buscador de Heridas</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Protagonistas sin arco emocional.</p>
+                <p class="text-gray-600 mb-6 text-sm">Conecta el trauma pasado del héroe con su decisión final en el clímax.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 13 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Director de Cámara</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Saltos de perspectiva (Head-hopping).</p>
+                <p class="text-gray-600 mb-6 text-sm">Mantiene el POV anclado y detecta cuando narras cosas que el personaje no sabe.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 14 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Destilador de Metáforas</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: Metáforas cliché o trilladas.</p>
+                <p class="text-gray-600 mb-6 text-sm">Crea analogías frescas basadas exclusivamente en el entorno de tu historia.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+
+            <!-- Asistente 15 -->
+            <div class="border border-gray-100 p-8 rounded-2xl bg-white card-gradient">
+                <h3 class="text-lg font-bold mb-2">Optimizador de Ganchos</h3>
+                <p class="text-sm text-gray-500 mb-4 font-medium text-blue-600">PROBLEMA: El lector cierra el libro al final del capítulo.</p>
+                <p class="text-gray-600 mb-6 text-sm">Refuerza entradas y salidas de capítulos con cliffhangers irresistibles.</p>
+                <button class="w-full py-3 bg-gray-50 border font-semibold rounded-lg hover:bg-black hover:text-white transition">Usar Asistente</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Escritores -->
+    <section class="py-20 bg-black text-white px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl serif mb-12">Para cada tipo de contador de historias</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Novelistas</h4>
+                    <p class="text-gray-400 text-sm">Control total de arcos narrativos y worldbuilding.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Guionistas</h4>
+                    <p class="text-gray-400 text-sm">Diálogos dialécticos y beats de tensión extrema.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Cuentistas</h4>
+                    <p class="text-gray-400 text-sm">Economía de lenguaje y finales impactantes.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Amateurs</h4>
+                    <p class="text-gray-400 text-sm">El mentor que necesitabas para terminar tu primer borrador.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Precios -->
+    <section id="precios" class="py-20 max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl serif text-center mb-16 underline decoration-blue-500 underline-offset-8">Invierte en tu obra</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Free -->
+            <div class="border p-10 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 italic serif underline">Prueba</h3>
+                    <div class="text-4xl font-bold mb-6">$0</div>
+                    <ul class="text-sm space-y-4 mb-8">
+                        <li>✓ 2 Asistentes Básicos</li>
+                        <li>✓ 1 Análisis de escena/mes</li>
+                        <li>✓ Exportación en Texto Plano</li>
+                    </ul>
+                </div>
+                <button class="w-full py-3 border border-black rounded-xl font-bold hover:bg-black hover:text-white transition">Empezar Gratis</button>
+            </div>
+            <!-- Mensual -->
+            <div class="border-2 border-black p-10 rounded-3xl flex flex-col justify-between relative bg-white">
+                <span class="absolute top-0 right-10 -translate-y-1/2 bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Recomendado</span>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 italic serif underline">Escritor Pro</h3>
+                    <div class="text-4xl font-bold mb-6">$19<span class="text-lg font-normal text-gray-500">/mes</span></div>
+                    <ul class="text-sm space-y-4 mb-8">
+                        <li>✓ Acceso a los 15 Asistentes</li>
+                        <li>✓ Análisis Ilimitados</li>
+                        <li>✓ Integración directa con Canvas</li>
+                        <li>✓ Soporte vía Gem Estrratega</li>
+                    </ul>
+                </div>
+                <button class="w-full py-3 bg-black text-white rounded-xl font-bold hover:bg-gray-800 transition">Suscribirse</button>
+            </div>
+            <!-- Por Asistente -->
+            <div class="border p-10 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 italic serif underline">A la Carta</h3>
+                    <div class="text-4xl font-bold mb-6">$5<span class="text-lg font-normal text-gray-500">/Gem</span></div>
+                    <ul class="text-sm space-y-4 mb-8">
+                        <li>✓ Desbloquea un asistente para siempre</li>
+                        <li>✓ Uso en 1 proyecto específico</li>
+                        <li>✓ Ideal para correcciones puntuales</li>
+                    </ul>
+                </div>
+                <button class="w-full py-3 border border-black rounded-xl font-bold hover:bg-black hover:text-white transition">Elegir Gem</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t mt-20 text-center text-gray-400 text-sm">
+        <p class="serif italic text-black text-lg mb-4">InkMaster AI — Puliendo el genio humano.</p>
+        <p>&copy; 2024 InkMaster AI. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Lógica simple para navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
